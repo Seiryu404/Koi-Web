@@ -1,6 +1,6 @@
-import { drizzle } from "drizzle-orm/libsql";
-import { createClient } from "@libsql/client";
+import { neon } from '@neondatabase/serverless';
+import { drizzle } from 'drizzle-orm/neon-http';
+import * as schema from './schema';
 
-const databaseUrl = process.env.DATABASE_URL || "file:./koi.db";
-const client = createClient({ url: databaseUrl });
-export const db = drizzle(client);
+const sql = neon(process.env.DATABASE_URL!);
+export const db = drizzle(sql, { schema });

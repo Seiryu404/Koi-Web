@@ -329,17 +329,17 @@ export default function Landing({ initialProducts }: { initialProducts: Koi[] })
         }`}
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8" aria-label="Main navigation">
-          <a href="#top" className="flex items-center gap-2.5" aria-label="Global Koi Alliance home">
+          <a href="#top" className="flex shrink-0 items-center gap-2.5" aria-label="Global Koi Alliance home">
             <img
               src="/logo.png"
               alt="Global Koi Alliance Logo"
-              className="h-10 w-10 rounded-2xl object-contain"
+              className="h-10 w-10 shrink-0 rounded-full bg-white object-contain p-0.5"
             />
-            <span className="leading-tight">
+            <span className="leading-tight whitespace-nowrap">
               <span className="font-display block text-[15px] font-extrabold tracking-tight text-white sm:text-base">
                 Global Koi <span className="text-[#FF8A5C]">Alliance</span>
               </span>
-              <span className="block text-[10px] font-semibold uppercase tracking-[0.22em] text-white/60">Est. 2012 • Niigata — Jakarta</span>
+              <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-white/60">Est. 2012 • Niigata — Jakarta</span>
             </span>
           </a>
 
@@ -901,7 +901,7 @@ export default function Landing({ initialProducts }: { initialProducts: Koi[] })
           <img
             src="/logo.png"
             alt="Global Koi Alliance Logo"
-            className="mx-auto h-16 w-16 rounded-3xl object-contain"
+            className="mx-auto h-16 w-16 rounded-full bg-white object-contain p-1 shadow-2xl shadow-orange-500/30"
           />
           <h2 className="font-display mt-7 text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">{t(lang, "ctaTitle")}</h2>
           <p className="mx-auto mt-5 max-w-xl leading-relaxed text-white/70">{t(lang, "ctaSub")}</p>
@@ -930,7 +930,7 @@ export default function Landing({ initialProducts }: { initialProducts: Koi[] })
                 <img
                   src="/logo.png"
                   alt="Global Koi Alliance Logo"
-                  className="h-10 w-10 rounded-2xl object-contain"
+                  className="h-10 w-10 rounded-full bg-white object-contain p-0.5"
                 />
                 <span className="font-display text-base font-extrabold">Global Koi <span className="text-[#FF8A5C]">Alliance</span></span>
               </a>

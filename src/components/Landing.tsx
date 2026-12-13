@@ -329,17 +329,19 @@ export default function Landing({ initialProducts }: { initialProducts: Koi[] })
         }`}
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8" aria-label="Main navigation">
-          <a href="#top" className="flex shrink-0 items-center gap-2.5" aria-label="Global Koi Alliance home">
+          <a href="#top" className="flex min-w-0 items-center gap-2" aria-label="Global Koi Alliance home">
             <img
               src="/logo.png"
               alt="Global Koi Alliance Logo"
-              className="h-10 w-10 shrink-0 rounded-full bg-white object-contain p-0.5"
+              className="h-9 w-9 shrink-0 rounded-full bg-white object-contain p-0.5 sm:h-10 sm:w-10"
             />
-            <span className="leading-tight whitespace-nowrap">
-              <span className="font-display block text-[15px] font-extrabold tracking-tight text-white sm:text-base">
+            <span className="min-w-0 leading-tight">
+              <span className="font-display block truncate text-sm font-extrabold tracking-tight text-white sm:text-base">
                 Global Koi <span className="text-[#FF8A5C]">Alliance</span>
               </span>
-              <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-white/60">Est. 2012 • Niigata — Jakarta</span>
+              <span className="hidden truncate text-[10px] font-semibold uppercase tracking-[0.18em] text-white/60 sm:block">
+                Est. 2012 • Niigata — Jakarta
+              </span>
             </span>
           </a>
 
@@ -358,16 +360,16 @@ export default function Landing({ initialProducts }: { initialProducts: Koi[] })
             ))}
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             {/* Language toggle */}
-            <div className="flex items-center rounded-full border border-white/20 bg-white/10 p-1 backdrop-blur" role="group" aria-label="Language">
-              <Globe className="ml-1.5 h-3.5 w-3.5 text-white/70" aria-hidden />
+            <div className="flex items-center rounded-full border border-white/20 bg-white/10 p-0.5 backdrop-blur sm:p-1" role="group" aria-label="Language">
+              <Globe className="ml-1.5 hidden h-3.5 w-3.5 text-white/70 sm:block" aria-hidden />
               {(["id", "en"] as Lang[]).map((l) => (
                 <button
                   key={l}
                   onClick={() => setLang(l)}
                   aria-pressed={lang === l}
-                  className={`rounded-full px-2.5 py-1 text-xs font-bold uppercase transition ${lang === l ? "bg-white text-[#071422]" : "text-white/70 hover:text-white"}`}
+                  className={`rounded-full px-2 py-1 text-[11px] font-bold uppercase transition sm:px-2.5 sm:text-xs ${lang === l ? "bg-white text-[#071422]" : "text-white/70 hover:text-white"}`}
                 >
                   {l}
                 </button>

@@ -330,9 +330,11 @@ export default function Landing({ initialProducts }: { initialProducts: Koi[] })
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8" aria-label="Main navigation">
           <a href="#top" className="flex items-center gap-2.5" aria-label="Global Koi Alliance home">
-            <span className="grid h-10 w-10 place-items-center rounded-2xl bg-gradient-to-br from-[#FF5A2D] to-[#F5B544] text-white shadow-lg shadow-orange-500/30">
-              <Fish className="h-5 w-5" aria-hidden />
-            </span>
+            <img
+              src="/logo.png"
+              alt="Global Koi Alliance Logo"
+              className="h-10 w-10 rounded-2xl object-contain"
+            />
             <span className="leading-tight">
               <span className="font-display block text-[15px] font-extrabold tracking-tight text-white sm:text-base">
                 Global Koi <span className="text-[#FF8A5C]">Alliance</span>
@@ -896,9 +898,11 @@ export default function Landing({ initialProducts }: { initialProducts: Koi[] })
           <div className="absolute left-1/2 top-1/2 h-96 w-[42rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#FF5A2D]/15 blur-[130px]" />
         </div>
         <div className="reveal relative mx-auto max-w-3xl px-4 text-center sm:px-6">
-          <span className="mx-auto grid h-16 w-16 place-items-center rounded-3xl bg-gradient-to-br from-[#FF5A2D] to-[#F5B544] shadow-2xl shadow-orange-500/30">
-            <Fish className="h-8 w-8" aria-hidden />
-          </span>
+          <img
+            src="/logo.png"
+            alt="Global Koi Alliance Logo"
+            className="mx-auto h-16 w-16 rounded-3xl object-contain"
+          />
           <h2 className="font-display mt-7 text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">{t(lang, "ctaTitle")}</h2>
           <p className="mx-auto mt-5 max-w-xl leading-relaxed text-white/70">{t(lang, "ctaSub")}</p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
@@ -923,7 +927,11 @@ export default function Landing({ initialProducts }: { initialProducts: Koi[] })
           <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
             <div>
               <a href="#top" className="flex items-center gap-2.5">
-                <span className="grid h-10 w-10 place-items-center rounded-2xl bg-gradient-to-br from-[#FF5A2D] to-[#F5B544] text-white"><Fish className="h-5 w-5" aria-hidden /></span>
+                <img
+                  src="/logo.png"
+                  alt="Global Koi Alliance Logo"
+                  className="h-10 w-10 rounded-2xl object-contain"
+                />
                 <span className="font-display text-base font-extrabold">Global Koi <span className="text-[#FF8A5C]">Alliance</span></span>
               </a>
               <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/60">{t(lang, "footerTag")}</p>

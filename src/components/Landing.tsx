@@ -966,7 +966,7 @@ export default function Landing({ initialProducts }: { initialProducts: Koi[] })
               <ul className="mt-4 space-y-3 text-sm text-white/70">
                 <li className="flex items-start gap-2.5"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#FF8A5C]" aria-hidden /> Jl. Koi Raya No. 88, Jakarta Selatan 12430, Indonesia</li>
                 <li className="flex items-center gap-2.5"><Phone className="h-4 w-4 shrink-0 text-[#FF8A5C]" aria-hidden /> +62 812-3456-7890</li>
-                <li className="flex items-center gap-2.5"><Mail className="h-4 w-4 shrink-0 text-[#FF8A5C]" aria-hidden /> hello@globalkoialliance.com</li>
+                <li className="flex items-center gap-2.5"><Mail className="h-4 w-4 shrink-0 text-[#FF8A5C]" aria-hidden /> executive@gmail.com</li>
                 <li className="flex items-center gap-2.5"><Clock className="h-4 w-4 shrink-0 text-[#FF8A5C]" aria-hidden /> 08.00–21.00 WIB • {lang === "id" ? "Setiap Hari" : "Every Day"}</li>
               </ul>
               <form className="mt-5 flex overflow-hidden rounded-full border border-white/15 bg-white/5 p-1" onSubmit={(e) => { e.preventDefault(); showToast(lang === "id" ? "Terima kasih! Anda terdaftar." : "Thanks! You're subscribed."); }}>

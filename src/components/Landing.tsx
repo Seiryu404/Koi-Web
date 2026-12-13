@@ -882,7 +882,7 @@ export default function Landing({ initialProducts }: { initialProducts: Koi[] })
               <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-[#25D366] text-white"><Headset className="h-6 w-6" aria-hidden /></span>
               <div>
                 <p className="font-display text-base font-bold">{lang === "id" ? "Masih ragu? Tim kami siap membantu." : "Still unsure? Our team is ready to help."}</p>
-                <p className="text-sm text-white/65">{lang === "id" ? "Konsultasi gratis via WhatsApp, balas < 5 menit (08.00–21.00 WIB)." : "Free consultation via WhatsApp, replies in < 5 min (08:00–21:00 WIB)."}</p>
+                <p className="text-sm text-white/65">{lang === "id" ? "Konsultasi gratis via WhatsApp, balas < 5 menit (24 Jam)." : "Free consultation via WhatsApp, replies in < 5 min (08:00–21:00 WIB)."}</p>
               </div>
             </div>
             <a href={waLink} target="_blank" rel="noreferrer" className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#25D366] px-6 py-3.5 text-sm font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#1fb857]">
